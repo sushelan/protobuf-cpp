@@ -1,0 +1,12 @@
+syntax = "proto3";
+package ytvideo;
+
+message UserPersonalData {
+  string name = 1;
+  int32  age  = 2;
+}
+
+message UserInfo {
+  int32            userId   = 1;
+  UserPersonalData personal = 2;
+}
