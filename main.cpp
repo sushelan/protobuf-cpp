@@ -5,7 +5,7 @@
 
 int main()
 {
-    ytvideo::UserInfo user;
+    protobuffer::UserInfo user;
     user.set_userid(1234);
     auto *personal = user.mutable_personal();
     personal->set_name("Sub");
@@ -20,7 +20,7 @@ int main()
     }
 
     // decode
-    ytvideo::UserInfo decoded;
+    protobuffer::UserInfo decoded;
     if (!decoded.ParseFromString(bytes))
     {
         std::cerr << "decoding failed\n";

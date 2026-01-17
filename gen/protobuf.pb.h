@@ -52,7 +52,7 @@ struct TableStruct_protobuf_2eproto {
 extern "C" {
 extern const ::google::protobuf::internal::DescriptorTable descriptor_table_protobuf_2eproto;
 }  // extern "C"
-namespace ytvideo {
+namespace protobuffer {
 class UserInfo;
 struct UserInfoDefaultTypeInternal;
 extern UserInfoDefaultTypeInternal _UserInfo_default_instance_;
@@ -61,13 +61,13 @@ class UserPersonalData;
 struct UserPersonalDataDefaultTypeInternal;
 extern UserPersonalDataDefaultTypeInternal _UserPersonalData_default_instance_;
 extern const ::google::protobuf::internal::ClassDataFull UserPersonalData_class_data_;
-}  // namespace ytvideo
+}  // namespace protobuffer
 namespace google {
 namespace protobuf {
 }  // namespace protobuf
 }  // namespace google
 
-namespace ytvideo {
+namespace protobuffer {
 
 // ===================================================================
 
@@ -75,7 +75,7 @@ namespace ytvideo {
 // -------------------------------------------------------------------
 
 class UserPersonalData final : public ::google::protobuf::Message
-/* @@protoc_insertion_point(class_definition:ytvideo.UserPersonalData) */ {
+/* @@protoc_insertion_point(class_definition:protobuffer.UserPersonalData) */ {
  public:
   inline UserPersonalData() : UserPersonalData(nullptr) {}
   ~UserPersonalData() PROTOBUF_FINAL;
@@ -193,7 +193,7 @@ class UserPersonalData final : public ::google::protobuf::Message
  private:
   template <typename T>
   friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
-  static ::absl::string_view FullMessageName() { return "ytvideo.UserPersonalData"; }
+  static ::absl::string_view FullMessageName() { return "protobuffer.UserPersonalData"; }
 
   explicit UserPersonalData(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
   UserPersonalData(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const UserPersonalData& from);
@@ -244,12 +244,12 @@ class UserPersonalData final : public ::google::protobuf::Message
   void _internal_set_age(::int32_t value);
 
   public:
-  // @@protoc_insertion_point(class_scope:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(class_scope:protobuffer.UserPersonalData)
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
   static const ::google::protobuf::internal::TcParseTable<1, 2,
-                                   0, 37,
+                                   0, 41,
                                    2>
       _table_;
 
@@ -282,7 +282,7 @@ extern const ::google::protobuf::internal::ClassDataFull UserPersonalData_class_
 // -------------------------------------------------------------------
 
 class UserInfo final : public ::google::protobuf::Message
-/* @@protoc_insertion_point(class_definition:ytvideo.UserInfo) */ {
+/* @@protoc_insertion_point(class_definition:protobuffer.UserInfo) */ {
  public:
   inline UserInfo() : UserInfo(nullptr) {}
   ~UserInfo() PROTOBUF_FINAL;
@@ -400,7 +400,7 @@ class UserInfo final : public ::google::protobuf::Message
  private:
   template <typename T>
   friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
-  static ::absl::string_view FullMessageName() { return "ytvideo.UserInfo"; }
+  static ::absl::string_view FullMessageName() { return "protobuffer.UserInfo"; }
 
   explicit UserInfo(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
   UserInfo(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const UserInfo& from);
@@ -426,19 +426,19 @@ class UserInfo final : public ::google::protobuf::Message
     kPersonalFieldNumber = 2,
     kUserIdFieldNumber = 1,
   };
-  // .ytvideo.UserPersonalData personal = 2;
+  // .protobuffer.UserPersonalData personal = 2;
   bool has_personal() const;
   void clear_personal() ;
-  const ::ytvideo::UserPersonalData& personal() const;
-  [[nodiscard]] ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE release_personal();
-  ::ytvideo::UserPersonalData* PROTOBUF_NONNULL mutable_personal();
-  void set_allocated_personal(::ytvideo::UserPersonalData* PROTOBUF_NULLABLE value);
-  void unsafe_arena_set_allocated_personal(::ytvideo::UserPersonalData* PROTOBUF_NULLABLE value);
-  ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE unsafe_arena_release_personal();
+  const ::protobuffer::UserPersonalData& personal() const;
+  [[nodiscard]] ::protobuffer::UserPersonalData* PROTOBUF_NULLABLE release_personal();
+  ::protobuffer::UserPersonalData* PROTOBUF_NONNULL mutable_personal();
+  void set_allocated_personal(::protobuffer::UserPersonalData* PROTOBUF_NULLABLE value);
+  void unsafe_arena_set_allocated_personal(::protobuffer::UserPersonalData* PROTOBUF_NULLABLE value);
+  ::protobuffer::UserPersonalData* PROTOBUF_NULLABLE unsafe_arena_release_personal();
 
   private:
-  const ::ytvideo::UserPersonalData& _internal_personal() const;
-  ::ytvideo::UserPersonalData* PROTOBUF_NONNULL _internal_mutable_personal();
+  const ::protobuffer::UserPersonalData& _internal_personal() const;
+  ::protobuffer::UserPersonalData* PROTOBUF_NONNULL _internal_mutable_personal();
 
   public:
   // int32 userId = 1;
@@ -451,7 +451,7 @@ class UserInfo final : public ::google::protobuf::Message
   void _internal_set_userid(::int32_t value);
 
   public:
-  // @@protoc_insertion_point(class_scope:ytvideo.UserInfo)
+  // @@protoc_insertion_point(class_scope:protobuffer.UserInfo)
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
@@ -477,7 +477,7 @@ class UserInfo final : public ::google::protobuf::Message
         const UserInfo& from_msg);
     ::google::protobuf::internal::HasBits<1> _has_bits_;
     ::google::protobuf::internal::CachedSize _cached_size_;
-    ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE personal_;
+    ::protobuffer::UserPersonalData* PROTOBUF_NULLABLE personal_;
     ::int32_t userid_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
@@ -512,7 +512,7 @@ inline void UserPersonalData::clear_name() {
 }
 inline const ::std::string& UserPersonalData::name() const
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:ytvideo.UserPersonalData.name)
+  // @@protoc_insertion_point(field_get:protobuffer.UserPersonalData.name)
   return _internal_name();
 }
 template <typename Arg_, typename... Args_>
@@ -520,13 +520,13 @@ PROTOBUF_ALWAYS_INLINE void UserPersonalData::set_name(Arg_&& arg, Args_... args
   ::google::protobuf::internal::TSanWrite(&_impl_);
   SetHasBit(_impl_._has_bits_[0], 0x00000001U);
   _impl_.name_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
-  // @@protoc_insertion_point(field_set:ytvideo.UserPersonalData.name)
+  // @@protoc_insertion_point(field_set:protobuffer.UserPersonalData.name)
 }
 inline ::std::string* PROTOBUF_NONNULL UserPersonalData::mutable_name()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
   SetHasBit(_impl_._has_bits_[0], 0x00000001U);
   ::std::string* _s = _internal_mutable_name();
-  // @@protoc_insertion_point(field_mutable:ytvideo.UserPersonalData.name)
+  // @@protoc_insertion_point(field_mutable:protobuffer.UserPersonalData.name)
   return _s;
 }
 inline const ::std::string& UserPersonalData::_internal_name() const {
@@ -543,7 +543,7 @@ inline ::std::string* PROTOBUF_NONNULL UserPersonalData::_internal_mutable_name(
 }
 inline ::std::string* PROTOBUF_NULLABLE UserPersonalData::release_name() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:ytvideo.UserPersonalData.name)
+  // @@protoc_insertion_point(field_release:protobuffer.UserPersonalData.name)
   if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
     return nullptr;
   }
@@ -565,7 +565,7 @@ inline void UserPersonalData::set_allocated_name(::std::string* PROTOBUF_NULLABL
   if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.name_.IsDefault()) {
     _impl_.name_.Set("", GetArena());
   }
-  // @@protoc_insertion_point(field_set_allocated:ytvideo.UserPersonalData.name)
+  // @@protoc_insertion_point(field_set_allocated:protobuffer.UserPersonalData.name)
 }
 
 // int32 age = 2;
@@ -576,13 +576,13 @@ inline void UserPersonalData::clear_age() {
                   0x00000002U);
 }
 inline ::int32_t UserPersonalData::age() const {
-  // @@protoc_insertion_point(field_get:ytvideo.UserPersonalData.age)
+  // @@protoc_insertion_point(field_get:protobuffer.UserPersonalData.age)
   return _internal_age();
 }
 inline void UserPersonalData::set_age(::int32_t value) {
   _internal_set_age(value);
   SetHasBit(_impl_._has_bits_[0], 0x00000002U);
-  // @@protoc_insertion_point(field_set:ytvideo.UserPersonalData.age)
+  // @@protoc_insertion_point(field_set:protobuffer.UserPersonalData.age)
 }
 inline ::int32_t UserPersonalData::_internal_age() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
@@ -605,13 +605,13 @@ inline void UserInfo::clear_userid() {
                   0x00000002U);
 }
 inline ::int32_t UserInfo::userid() const {
-  // @@protoc_insertion_point(field_get:ytvideo.UserInfo.userId)
+  // @@protoc_insertion_point(field_get:protobuffer.UserInfo.userId)
   return _internal_userid();
 }
 inline void UserInfo::set_userid(::int32_t value) {
   _internal_set_userid(value);
   SetHasBit(_impl_._has_bits_[0], 0x00000002U);
-  // @@protoc_insertion_point(field_set:ytvideo.UserInfo.userId)
+  // @@protoc_insertion_point(field_set:protobuffer.UserInfo.userId)
 }
 inline ::int32_t UserInfo::_internal_userid() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
@@ -622,7 +622,7 @@ inline void UserInfo::_internal_set_userid(::int32_t value) {
   _impl_.userid_ = value;
 }
 
-// .ytvideo.UserPersonalData personal = 2;
+// .protobuffer.UserPersonalData personal = 2;
 inline bool UserInfo::has_personal() const {
   bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000001U);
   PROTOBUF_ASSUME(!value || _impl_.personal_ != nullptr);
@@ -634,34 +634,34 @@ inline void UserInfo::clear_personal() {
   ClearHasBit(_impl_._has_bits_[0],
                   0x00000001U);
 }
-inline const ::ytvideo::UserPersonalData& UserInfo::_internal_personal() const {
+inline const ::protobuffer::UserPersonalData& UserInfo::_internal_personal() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
-  const ::ytvideo::UserPersonalData* p = _impl_.personal_;
-  return p != nullptr ? *p : reinterpret_cast<const ::ytvideo::UserPersonalData&>(::ytvideo::_UserPersonalData_default_instance_);
+  const ::protobuffer::UserPersonalData* p = _impl_.personal_;
+  return p != nullptr ? *p : reinterpret_cast<const ::protobuffer::UserPersonalData&>(::protobuffer::_UserPersonalData_default_instance_);
 }
-inline const ::ytvideo::UserPersonalData& UserInfo::personal() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:ytvideo.UserInfo.personal)
+inline const ::protobuffer::UserPersonalData& UserInfo::personal() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:protobuffer.UserInfo.personal)
   return _internal_personal();
 }
 inline void UserInfo::unsafe_arena_set_allocated_personal(
-    ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE value) {
+    ::protobuffer::UserPersonalData* PROTOBUF_NULLABLE value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (GetArena() == nullptr) {
     delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.personal_);
   }
-  _impl_.personal_ = reinterpret_cast<::ytvideo::UserPersonalData*>(value);
+  _impl_.personal_ = reinterpret_cast<::protobuffer::UserPersonalData*>(value);
   if (value != nullptr) {
     SetHasBit(_impl_._has_bits_[0], 0x00000001U);
   } else {
     ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
   }
-  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:ytvideo.UserInfo.personal)
+  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:protobuffer.UserInfo.personal)
 }
-inline ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE UserInfo::release_personal() {
+inline ::protobuffer::UserPersonalData* PROTOBUF_NULLABLE UserInfo::release_personal() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
 
   ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
-  ::ytvideo::UserPersonalData* released = _impl_.personal_;
+  ::protobuffer::UserPersonalData* released = _impl_.personal_;
   _impl_.personal_ = nullptr;
   if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
     auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
@@ -676,31 +676,31 @@ inline ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE UserInfo::release_personal
   }
   return released;
 }
-inline ::ytvideo::UserPersonalData* PROTOBUF_NULLABLE UserInfo::unsafe_arena_release_personal() {
+inline ::protobuffer::UserPersonalData* PROTOBUF_NULLABLE UserInfo::unsafe_arena_release_personal() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:ytvideo.UserInfo.personal)
+  // @@protoc_insertion_point(field_release:protobuffer.UserInfo.personal)
 
   ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
-  ::ytvideo::UserPersonalData* temp = _impl_.personal_;
+  ::protobuffer::UserPersonalData* temp = _impl_.personal_;
   _impl_.personal_ = nullptr;
   return temp;
 }
-inline ::ytvideo::UserPersonalData* PROTOBUF_NONNULL UserInfo::_internal_mutable_personal() {
+inline ::protobuffer::UserPersonalData* PROTOBUF_NONNULL UserInfo::_internal_mutable_personal() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (_impl_.personal_ == nullptr) {
-    auto* p = ::google::protobuf::Message::DefaultConstruct<::ytvideo::UserPersonalData>(GetArena());
-    _impl_.personal_ = reinterpret_cast<::ytvideo::UserPersonalData*>(p);
+    auto* p = ::google::protobuf::Message::DefaultConstruct<::protobuffer::UserPersonalData>(GetArena());
+    _impl_.personal_ = reinterpret_cast<::protobuffer::UserPersonalData*>(p);
   }
   return _impl_.personal_;
 }
-inline ::ytvideo::UserPersonalData* PROTOBUF_NONNULL UserInfo::mutable_personal()
+inline ::protobuffer::UserPersonalData* PROTOBUF_NONNULL UserInfo::mutable_personal()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
   SetHasBit(_impl_._has_bits_[0], 0x00000001U);
-  ::ytvideo::UserPersonalData* _msg = _internal_mutable_personal();
-  // @@protoc_insertion_point(field_mutable:ytvideo.UserInfo.personal)
+  ::protobuffer::UserPersonalData* _msg = _internal_mutable_personal();
+  // @@protoc_insertion_point(field_mutable:protobuffer.UserInfo.personal)
   return _msg;
 }
-inline void UserInfo::set_allocated_personal(::ytvideo::UserPersonalData* PROTOBUF_NULLABLE value) {
+inline void UserInfo::set_allocated_personal(::protobuffer::UserPersonalData* PROTOBUF_NULLABLE value) {
   ::google::protobuf::Arena* message_arena = GetArena();
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (message_arena == nullptr) {
@@ -717,8 +717,8 @@ inline void UserInfo::set_allocated_personal(::ytvideo::UserPersonalData* PROTOB
     ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
   }
 
-  _impl_.personal_ = reinterpret_cast<::ytvideo::UserPersonalData*>(value);
-  // @@protoc_insertion_point(field_set_allocated:ytvideo.UserInfo.personal)
+  _impl_.personal_ = reinterpret_cast<::protobuffer::UserPersonalData*>(value);
+  // @@protoc_insertion_point(field_set_allocated:protobuffer.UserInfo.personal)
 }
 
 #ifdef __GNUC__
@@ -726,7 +726,7 @@ inline void UserInfo::set_allocated_personal(::ytvideo::UserPersonalData* PROTOB
 #endif  // __GNUC__
 
 // @@protoc_insertion_point(namespace_scope)
-}  // namespace ytvideo
+}  // namespace protobuffer
 
 
 // @@protoc_insertion_point(global_scope)

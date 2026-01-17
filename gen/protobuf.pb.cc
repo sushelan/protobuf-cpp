@@ -24,7 +24,7 @@ PROTOBUF_PRAGMA_INIT_SEG
 namespace _pb = ::google::protobuf;
 namespace _pbi = ::google::protobuf::internal;
 namespace _fl = ::google::protobuf::internal::field_layout;
-namespace ytvideo {
+namespace protobuffer {
 
 inline constexpr UserPersonalData::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
@@ -79,7 +79,7 @@ struct UserInfoDefaultTypeInternal {
 
 PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
     PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 UserInfoDefaultTypeInternal _UserInfo_default_instance_;
-}  // namespace ytvideo
+}  // namespace protobuffer
 static constexpr const ::_pb::EnumDescriptor* PROTOBUF_NONNULL* PROTOBUF_NULLABLE
     file_level_enum_descriptors_protobuf_2eproto = nullptr;
 static constexpr const ::_pb::ServiceDescriptor* PROTOBUF_NONNULL* PROTOBUF_NULLABLE
@@ -88,42 +88,43 @@ const ::uint32_t
     TableStruct_protobuf_2eproto::offsets[] ABSL_ATTRIBUTE_SECTION_VARIABLE(
         protodesc_cold) = {
         0x081, // bitmap
-        PROTOBUF_FIELD_OFFSET(::ytvideo::UserPersonalData, _impl_._has_bits_),
+        PROTOBUF_FIELD_OFFSET(::protobuffer::UserPersonalData, _impl_._has_bits_),
         5, // hasbit index offset
-        PROTOBUF_FIELD_OFFSET(::ytvideo::UserPersonalData, _impl_.name_),
-        PROTOBUF_FIELD_OFFSET(::ytvideo::UserPersonalData, _impl_.age_),
+        PROTOBUF_FIELD_OFFSET(::protobuffer::UserPersonalData, _impl_.name_),
+        PROTOBUF_FIELD_OFFSET(::protobuffer::UserPersonalData, _impl_.age_),
         0,
         1,
         0x081, // bitmap
-        PROTOBUF_FIELD_OFFSET(::ytvideo::UserInfo, _impl_._has_bits_),
+        PROTOBUF_FIELD_OFFSET(::protobuffer::UserInfo, _impl_._has_bits_),
         5, // hasbit index offset
-        PROTOBUF_FIELD_OFFSET(::ytvideo::UserInfo, _impl_.userid_),
-        PROTOBUF_FIELD_OFFSET(::ytvideo::UserInfo, _impl_.personal_),
+        PROTOBUF_FIELD_OFFSET(::protobuffer::UserInfo, _impl_.userid_),
+        PROTOBUF_FIELD_OFFSET(::protobuffer::UserInfo, _impl_.personal_),
         1,
         0,
 };
 
 static const ::_pbi::MigrationSchema
     schemas[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
-        {0, sizeof(::ytvideo::UserPersonalData)},
-        {7, sizeof(::ytvideo::UserInfo)},
+        {0, sizeof(::protobuffer::UserPersonalData)},
+        {7, sizeof(::protobuffer::UserInfo)},
 };
 static const ::_pb::Message* PROTOBUF_NONNULL const file_default_instances[] = {
-    &::ytvideo::_UserPersonalData_default_instance_._instance,
-    &::ytvideo::_UserInfo_default_instance_._instance,
+    &::protobuffer::_UserPersonalData_default_instance_._instance,
+    &::protobuffer::_UserInfo_default_instance_._instance,
 };
 const char descriptor_table_protodef_protobuf_2eproto[] ABSL_ATTRIBUTE_SECTION_VARIABLE(
     protodesc_cold) = {
-    "\n\016protobuf.proto\022\007ytvideo\"-\n\020UserPersona"
-    "lData\022\014\n\004name\030\001 \001(\t\022\013\n\003age\030\002 \001(\005\"G\n\010User"
-    "Info\022\016\n\006userId\030\001 \001(\005\022+\n\010personal\030\002 \001(\0132\031"
-    ".ytvideo.UserPersonalDatab\006proto3"
+    "\n\016protobuf.proto\022\013protobuffer\"-\n\020UserPer"
+    "sonalData\022\014\n\004name\030\001 \001(\t\022\013\n\003age\030\002 \001(\005\"K\n\010"
+    "UserInfo\022\016\n\006userId\030\001 \001(\005\022/\n\010personal\030\002 \001"
+    "(\0132\035.protobuffer.UserPersonalDatab\006proto"
+    "3"
 };
 static ::absl::once_flag descriptor_table_protobuf_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_protobuf_2eproto = {
     false,
     false,
-    153,
+    161,
     descriptor_table_protodef_protobuf_2eproto,
     "protobuf.proto",
     &descriptor_table_protobuf_2eproto_once,
@@ -136,7 +137,7 @@ PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_protobuf_2epro
     file_level_enum_descriptors_protobuf_2eproto,
     file_level_service_descriptors_protobuf_2eproto,
 };
-namespace ytvideo {
+namespace protobuffer {
 // ===================================================================
 
 class UserPersonalData::_Internal {
@@ -154,12 +155,12 @@ UserPersonalData::UserPersonalData(::google::protobuf::Arena* PROTOBUF_NULLABLE 
     : ::google::protobuf::Message(arena) {
 #endif  // PROTOBUF_CUSTOM_VTABLE
   SharedCtor(arena);
-  // @@protoc_insertion_point(arena_constructor:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(arena_constructor:protobuffer.UserPersonalData)
 }
 PROTOBUF_NDEBUG_INLINE UserPersonalData::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
     [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
-    [[maybe_unused]] const ::ytvideo::UserPersonalData& from_msg)
+    [[maybe_unused]] const ::protobuffer::UserPersonalData& from_msg)
       : _has_bits_{from._has_bits_},
         _cached_size_{0},
         name_(arena, from.name_) {}
@@ -179,7 +180,7 @@ UserPersonalData::UserPersonalData(
   new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
   _impl_.age_ = from._impl_.age_;
 
-  // @@protoc_insertion_point(copy_constructor:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(copy_constructor:protobuffer.UserPersonalData)
 }
 PROTOBUF_NDEBUG_INLINE UserPersonalData::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
@@ -192,7 +193,7 @@ inline void UserPersonalData::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) 
   _impl_.age_ = {};
 }
 UserPersonalData::~UserPersonalData() {
-  // @@protoc_insertion_point(destructor:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(destructor:protobuffer.UserPersonalData)
   SharedDtor(*this);
 }
 inline void UserPersonalData::SharedDtor(MessageLite& self) {
@@ -249,7 +250,7 @@ UserPersonalData::GetClassData() const {
   return UserPersonalData_class_data_.base();
 }
 PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
-const ::_pbi::TcParseTable<1, 2, 0, 37, 2>
+const ::_pbi::TcParseTable<1, 2, 0, 41, 2>
 UserPersonalData::_table_ = {
   {
     PROTOBUF_FIELD_OFFSET(UserPersonalData, _impl_._has_bits_),
@@ -265,7 +266,7 @@ UserPersonalData::_table_ = {
     nullptr,  // post_loop_handler
     ::_pbi::TcParser::GenericFallback,  // fallback
     #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
-    ::_pbi::TcParser::GetTable<::ytvideo::UserPersonalData>(),  // to_prefetch
+    ::_pbi::TcParser::GetTable<::protobuffer::UserPersonalData>(),  // to_prefetch
     #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
   }, {{
     // int32 age = 2;
@@ -286,13 +287,13 @@ UserPersonalData::_table_ = {
   }},
   // no aux_entries
   {{
-    "\30\4\0\0\0\0\0\0"
-    "ytvideo.UserPersonalData"
+    "\34\4\0\0\0\0\0\0"
+    "protobuffer.UserPersonalData"
     "name"
   }},
 };
 PROTOBUF_NOINLINE void UserPersonalData::Clear() {
-// @@protoc_insertion_point(message_clear_start:ytvideo.UserPersonalData)
+// @@protoc_insertion_point(message_clear_start:protobuffer.UserPersonalData)
   ::google::protobuf::internal::TSanWrite(&_impl_);
   ::uint32_t cached_has_bits = 0;
   // Prevent compiler warnings about cached_has_bits being unused
@@ -321,7 +322,7 @@ PROTOBUF_NOINLINE void UserPersonalData::Clear() {
   if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
     this_.CheckHasBitConsistency();
   }
-  // @@protoc_insertion_point(serialize_to_array_start:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(serialize_to_array_start:protobuffer.UserPersonalData)
   ::uint32_t cached_has_bits = 0;
   (void)cached_has_bits;
 
@@ -331,7 +332,7 @@ PROTOBUF_NOINLINE void UserPersonalData::Clear() {
     if (!this_._internal_name().empty()) {
       const ::std::string& _s = this_._internal_name();
       ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
-          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "ytvideo.UserPersonalData.name");
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "protobuffer.UserPersonalData.name");
       target = stream->WriteStringMaybeAliased(1, _s, target);
     }
   }
@@ -350,7 +351,7 @@ PROTOBUF_NOINLINE void UserPersonalData::Clear() {
         ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
             this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
   }
-  // @@protoc_insertion_point(serialize_to_array_end:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(serialize_to_array_end:protobuffer.UserPersonalData)
   return target;
 }
 
@@ -361,7 +362,7 @@ PROTOBUF_NOINLINE void UserPersonalData::Clear() {
 ::size_t UserPersonalData::ByteSizeLong() const {
   const UserPersonalData& this_ = *this;
 #endif  // PROTOBUF_CUSTOM_VTABLE
-  // @@protoc_insertion_point(message_byte_size_start:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(message_byte_size_start:protobuffer.UserPersonalData)
   ::size_t total_size = 0;
 
   ::uint32_t cached_has_bits = 0;
@@ -398,7 +399,7 @@ void UserPersonalData::MergeImpl(::google::protobuf::MessageLite& to_msg,
   if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
     from.CheckHasBitConsistency();
   }
-  // @@protoc_insertion_point(class_specific_merge_from_start:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(class_specific_merge_from_start:protobuffer.UserPersonalData)
   ABSL_DCHECK_NE(&from, _this);
   ::uint32_t cached_has_bits = 0;
   (void)cached_has_bits;
@@ -426,7 +427,7 @@ void UserPersonalData::MergeImpl(::google::protobuf::MessageLite& to_msg,
 }
 
 void UserPersonalData::CopyFrom(const UserPersonalData& from) {
-  // @@protoc_insertion_point(class_specific_copy_from_start:ytvideo.UserPersonalData)
+  // @@protoc_insertion_point(class_specific_copy_from_start:protobuffer.UserPersonalData)
   if (&from == this) return;
   Clear();
   MergeFrom(from);
@@ -463,12 +464,12 @@ UserInfo::UserInfo(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
     : ::google::protobuf::Message(arena) {
 #endif  // PROTOBUF_CUSTOM_VTABLE
   SharedCtor(arena);
-  // @@protoc_insertion_point(arena_constructor:ytvideo.UserInfo)
+  // @@protoc_insertion_point(arena_constructor:protobuffer.UserInfo)
 }
 PROTOBUF_NDEBUG_INLINE UserInfo::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
     [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
-    [[maybe_unused]] const ::ytvideo::UserInfo& from_msg)
+    [[maybe_unused]] const ::protobuffer::UserInfo& from_msg)
       : _has_bits_{from._has_bits_},
         _cached_size_{0} {}
 
@@ -491,7 +492,7 @@ UserInfo::UserInfo(
                 : nullptr;
   _impl_.userid_ = from._impl_.userid_;
 
-  // @@protoc_insertion_point(copy_constructor:ytvideo.UserInfo)
+  // @@protoc_insertion_point(copy_constructor:protobuffer.UserInfo)
 }
 PROTOBUF_NDEBUG_INLINE UserInfo::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
@@ -508,7 +509,7 @@ inline void UserInfo::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
                sizeof(Impl_::userid_));
 }
 UserInfo::~UserInfo() {
-  // @@protoc_insertion_point(destructor:ytvideo.UserInfo)
+  // @@protoc_insertion_point(destructor:protobuffer.UserInfo)
   SharedDtor(*this);
 }
 inline void UserInfo::SharedDtor(MessageLite& self) {
@@ -581,10 +582,10 @@ UserInfo::_table_ = {
     nullptr,  // post_loop_handler
     ::_pbi::TcParser::GenericFallback,  // fallback
     #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
-    ::_pbi::TcParser::GetTable<::ytvideo::UserInfo>(),  // to_prefetch
+    ::_pbi::TcParser::GetTable<::protobuffer::UserInfo>(),  // to_prefetch
     #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
   }, {{
-    // .ytvideo.UserPersonalData personal = 2;
+    // .protobuffer.UserPersonalData personal = 2;
     {::_pbi::TcParser::FastMtS1,
      {18, 0, 0,
       PROTOBUF_FIELD_OFFSET(UserInfo, _impl_.personal_)}},
@@ -597,17 +598,17 @@ UserInfo::_table_ = {
   }}, {{
     // int32 userId = 1;
     {PROTOBUF_FIELD_OFFSET(UserInfo, _impl_.userid_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
-    // .ytvideo.UserPersonalData personal = 2;
+    // .protobuffer.UserPersonalData personal = 2;
     {PROTOBUF_FIELD_OFFSET(UserInfo, _impl_.personal_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
   }},
   {{
-      {::_pbi::TcParser::GetTable<::ytvideo::UserPersonalData>()},
+      {::_pbi::TcParser::GetTable<::protobuffer::UserPersonalData>()},
   }},
   {{
   }},
 };
 PROTOBUF_NOINLINE void UserInfo::Clear() {
-// @@protoc_insertion_point(message_clear_start:ytvideo.UserInfo)
+// @@protoc_insertion_point(message_clear_start:protobuffer.UserInfo)
   ::google::protobuf::internal::TSanWrite(&_impl_);
   ::uint32_t cached_has_bits = 0;
   // Prevent compiler warnings about cached_has_bits being unused
@@ -637,7 +638,7 @@ PROTOBUF_NOINLINE void UserInfo::Clear() {
   if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
     this_.CheckHasBitConsistency();
   }
-  // @@protoc_insertion_point(serialize_to_array_start:ytvideo.UserInfo)
+  // @@protoc_insertion_point(serialize_to_array_start:protobuffer.UserInfo)
   ::uint32_t cached_has_bits = 0;
   (void)cached_has_bits;
 
@@ -651,7 +652,7 @@ PROTOBUF_NOINLINE void UserInfo::Clear() {
     }
   }
 
-  // .ytvideo.UserPersonalData personal = 2;
+  // .protobuffer.UserPersonalData personal = 2;
   if (CheckHasBit(cached_has_bits, 0x00000001U)) {
     target = ::google::protobuf::internal::WireFormatLite::InternalWriteMessage(
         2, *this_._impl_.personal_, this_._impl_.personal_->GetCachedSize(), target,
@@ -663,7 +664,7 @@ PROTOBUF_NOINLINE void UserInfo::Clear() {
         ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
             this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
   }
-  // @@protoc_insertion_point(serialize_to_array_end:ytvideo.UserInfo)
+  // @@protoc_insertion_point(serialize_to_array_end:protobuffer.UserInfo)
   return target;
 }
 
@@ -674,7 +675,7 @@ PROTOBUF_NOINLINE void UserInfo::Clear() {
 ::size_t UserInfo::ByteSizeLong() const {
   const UserInfo& this_ = *this;
 #endif  // PROTOBUF_CUSTOM_VTABLE
-  // @@protoc_insertion_point(message_byte_size_start:ytvideo.UserInfo)
+  // @@protoc_insertion_point(message_byte_size_start:protobuffer.UserInfo)
   ::size_t total_size = 0;
 
   ::uint32_t cached_has_bits = 0;
@@ -684,7 +685,7 @@ PROTOBUF_NOINLINE void UserInfo::Clear() {
   ::_pbi::Prefetch5LinesFrom7Lines(&this_);
   cached_has_bits = this_._impl_._has_bits_[0];
   if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
-    // .ytvideo.UserPersonalData personal = 2;
+    // .protobuffer.UserPersonalData personal = 2;
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       total_size += 1 +
                     ::google::protobuf::internal::WireFormatLite::MessageSize(*this_._impl_.personal_);
@@ -710,7 +711,7 @@ void UserInfo::MergeImpl(::google::protobuf::MessageLite& to_msg,
     from.CheckHasBitConsistency();
   }
   ::google::protobuf::Arena* arena = _this->GetArena();
-  // @@protoc_insertion_point(class_specific_merge_from_start:ytvideo.UserInfo)
+  // @@protoc_insertion_point(class_specific_merge_from_start:protobuffer.UserInfo)
   ABSL_DCHECK_NE(&from, _this);
   ::uint32_t cached_has_bits = 0;
   (void)cached_has_bits;
@@ -737,7 +738,7 @@ void UserInfo::MergeImpl(::google::protobuf::MessageLite& to_msg,
 }
 
 void UserInfo::CopyFrom(const UserInfo& from) {
-  // @@protoc_insertion_point(class_specific_copy_from_start:ytvideo.UserInfo)
+  // @@protoc_insertion_point(class_specific_copy_from_start:protobuffer.UserInfo)
   if (&from == this) return;
   Clear();
   MergeFrom(from);
@@ -760,7 +761,7 @@ void UserInfo::InternalSwap(UserInfo* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) 
   return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
 }
 // @@protoc_insertion_point(namespace_scope)
-}  // namespace ytvideo
+}  // namespace protobuffer
 namespace google {
 namespace protobuf {
 }  // namespace protobuf
